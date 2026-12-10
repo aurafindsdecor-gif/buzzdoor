@@ -1,0 +1,3 @@
+[build]
+  base = "buzzdoor/buzdoor-site"
+  publish = "."

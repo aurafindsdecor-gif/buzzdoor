@@ -1,4 +1,4 @@
-# BUZDOOR CRM setup
+# BUZZDOOR CRM setup
 All settings go in **config.js**. Use Google Sheets OR Supabase, not both.
 
 ## Option A: Google Sheets (easiest)
